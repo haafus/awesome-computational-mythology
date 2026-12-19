@@ -79,6 +79,7 @@ Structured comparative databases and reference systems that bring together cultu
 
 Structured information needed to interpret distributions, model contact, and control for historical, geographic, linguistic, and social relationships. These resources complement folklore corpora and motif indexes rather than replacing them.
 
+- [Chinese Zodiac Calendar 1930-2031](https://github.com/chinamaxxingguide/chinese-zodiac-calendar) - Lunar New Year dates, sexagenary year names, zodiac animals, and elements as JSON and CSV, with a script that recomputes them, for dating festivals and year cycles in comparative work.
 - [D-PLACE](https://d-place.org) - Language, culture, environment, and geographic information for human societies; includes the Ethnographic Atlas.
 - [Glottolog](https://glottolog.org) - Language classification, genealogical relationships, and bibliographic metadata.
 - [Historical Basemaps](https://github.com/aourednik/historical-basemaps) - Dated political boundaries in GeoJSON for historical-geographic analysis.
